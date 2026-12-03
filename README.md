@@ -11,6 +11,9 @@ git push -u origin main
 ```
 GitHub'da **Settings → Pages → Branch: main / (root)** seçin. Adres: `https://KULLANICI.github.io/amiral-batti/`. Tüm yollar göreceli olduğundan alt dizinde çalışır.
 
+## Atış kuralı
+Bir kareye atış, hayatta olan tüm rakiplerin haritasında aynı koordinata gider. İstatistiklerde atış/isabet her rakip haritası için ayrı sayılır (isabet % hiçbir zaman 100'ü geçmez).
+
 ## PWA kurulumu
 Android/Chrome: menü → "Ana ekrana ekle". iOS/Safari: Paylaş → "Ana Ekrana Ekle". İlk açılıştan sonra çevrimdışı çalışır. Sürüm yükseltirken `sw.js` içindeki `C` önbellek adını ve `app.js` içindeki `VER` değerini değiştirin.
 
